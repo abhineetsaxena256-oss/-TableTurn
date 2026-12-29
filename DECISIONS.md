@@ -14,3 +14,9 @@
 - DEC-009 (Q9): Keep `CYB` prices as-is on import (verify against `Read me` note) rather than blindly adding Rs 10 twice.
 - DEC-010 (Q10): Blank `STATUS` defaults to `ACTIVE`; blank/`see contract` `MEAL_RULE` falls back to Section 11 contract rule (flagged as corrected).
 - DEC-011 (Q11): Store amounts in paise, show 2 decimals on monthly bill, keep `"GST included"` note without extra tax breakdown.
+- DEC-012 (CR-01): Deduplicate exact EMP_ID matches on import; report must still account for all 411 rows (provisional message-only confirmation from Lavanya; link could not be opened on client side).
+- DEC-013 (CR-01): Convert price strings to numeric GST-inclusive values (provisional message-only confirmation).
+- DEC-014 (CR-01): Load ACTIVE = N rows as inactive on Day 1 (provisional message-only confirmation).
+
+## Scope Guard
+- Any change beyond DEC-012, DEC-013, and DEC-014 requires Lavanya's written approval before building (see `docs/client-reply-cr-01.md`).
