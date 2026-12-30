@@ -19,6 +19,7 @@
 - DEC-013 (CR-01): Convert price strings to numeric GST-inclusive values (provisional message-only confirmation).
 - DEC-014 (CR-01): Load `ACTIVE = N` rows as inactive on Day 1 (provisional message-only confirmation).
 - DEC-015 (Slice 1 Design Approval): Design approved for Slice 1 only based on written summary/confirmations (link could not be opened on client side). Subsidy rules stored per company in a configurable setting (changeable without code change). All builds past Slice 1 remain on hold until written approval from Lavanya.
+- - DEC-016 (Company Subsidy Display): Confirmed with Lavanya Reddy (30 Dec) — order screen and receipt will show both shares plainly (part paid by company and part paid by employee). No "you saved Rs X" banners will be added, as companies may object to that wording. No new scope added beyond Slice 1.
 
 ## Scope Guard
 - Any change beyond `DEC-012` to `DEC-015` requires Lavanya's written approval before building (see `docs/client-reply-cr-01.md`).
