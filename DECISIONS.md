@@ -21,7 +21,7 @@
 - DEC-015 (Slice 1 Design Approval): Design approved for Slice 1 only based on written summary/confirmations (link could not be opened on client side). Subsidy rules stored per company in a configurable setting (changeable without code change). All builds past Slice 1 remain on hold until written approval from Lavanya.
 - DEC-016 (Company Subsidy Display): Confirmed with Lavanya Reddy (30 Dec) — order screen and receipt will show both shares plainly and at equal weight (company-paid and employee-paid). No "big and bold" figure or "you saved Rs X" banners will be added. No new scope added beyond Slice 1.
 - DEC-017 (Prepaid Meal Plan - Cancellations/Closures): Provisional assumption (next release) — cancelled orders or days with no counter open restore the lunch credit with no penalty.
-- DEC-018 (Prepaid Meal Plan - Joiners/Leavers): Provisional assumption (next release) — mid-month joiners get pro-rated credits; leavers have remaining credits frozen/settled on exit.
+- DEC-018 (Prepaid Meal Plan - Joiners/Leavers): Provisional assumption (next release) — mid-month joiners get pro-rated credits based on remaining active days. For leavers, unused credits are frozen on the exit date and refunded to the company at `(unused credits) × (monthly plan price ÷ 22)` as a credit/adjustment line in the next monthly settlement bill (no post-exit usage).
 - DEC-019 (Prepaid Meal Plan - Expiry): Provisional assumption (next release) — unused monthly lunch credits lapse at month-end with no carry-forward.
 
 ## Scope Guard
